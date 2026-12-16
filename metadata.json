@@ -1,0 +1,6 @@
+{
+  "name": "تشطيب كوم | تشطيب شقق وفلل على المفتاح في مصر",
+  "description": "تشطيب شقق وفلل من أول المحارة لحد التسليم في القاهرة والجيزة والقليوبية، بأسعار معلنة للمتر وحاسبة مقايسة فورية وعرض سعر مكتوب بالبنود.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
